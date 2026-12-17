@@ -97,5 +97,6 @@
   "Mittwoch, 17.03.2027",
   "Donnerstag, 18.03.2027",
   "Freitag, 19.03.2027"
- ]
+ ],
+ "error:list": "Category list: HTTPSConnectionPool(host='termine.staedteregion-aachen.de', port=443): Max retries exceeded with url: /auslaenderamt/select2?md=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='termine.staedteregion-aachen.de', port=443) at 0x75189bd1bd10>, 'Connection to termine.staedteregion-aachen.de timed out. (connect timeout=30)'))"
 }
