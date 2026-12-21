@@ -1,5 +1,6 @@
 {
  "Infostelle – Beratungs- und Antragsservice": [
+  "Mittwoch, 17.02.2027",
   "Donnerstag, 15.04.2027",
   "Freitag, 16.04.2027",
   "Montag, 19.04.2027",
@@ -42,12 +43,18 @@
   "Dienstag, 15.06.2027",
   "Mittwoch, 16.06.2027",
   "Donnerstag, 17.06.2027",
-  "Freitag, 18.06.2027"
+  "Freitag, 18.06.2027",
+  "Montag, 21.06.2027",
+  "Dienstag, 22.06.2027",
+  "Mittwoch, 23.06.2027",
+  "Donnerstag, 24.06.2027",
+  "Freitag, 25.06.2027"
  ],
- "Einladung/Visa – Verpflichtungserklärung/ Einladung (Antragstellung vor Ort)": [],
+ "Einladung/Visa – Verpflichtungserklärung/ Einladung (Antragstellung vor Ort)": [
+  "Montag, 15.02.2027"
+ ],
  "Einladung/Visa – Verpflichtungserklärung/ Einladung (Videotermin)": [],
  "Abholung – Abholung Aufenthaltserlaubnis": [
-  "Freitag, 18.12.2026",
   "Mittwoch, 06.01.2027",
   "Montag, 11.01.2027",
   "Dienstag, 12.01.2027",
@@ -96,7 +103,7 @@
   "Montag, 15.03.2027",
   "Dienstag, 16.03.2027",
   "Mittwoch, 17.03.2027",
-  "Donnerstag, 18.03.2027"
- ],
- "error:list": "Category list: HTTPSConnectionPool(host='termine.staedteregion-aachen.de', port=443): Read timed out. (read timeout=30)"
+  "Donnerstag, 18.03.2027",
+  "Freitag, 19.03.2027"
+ ]
 }
