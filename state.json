@@ -46,7 +46,7 @@
   "Donnerstag, 24.06.2027",
   "Freitag, 25.06.2027"
  ],
- "Einladung/Visa – Verpflichtungserklärung/ Einladung (Antragstellung vor Ort)": [],
+ "error:Einladung/Visa – Verpflichtungserklärung/ Einladung (Antragstellung vor Ort)": "Einladung/Visa – Verpflichtungserklärung/ Einladung (Antragstellung vor Ort): Location field not found - the site layout may have changed",
  "Einladung/Visa – Verpflichtungserklärung/ Einladung (Videotermin)": [],
  "Abholung – Abholung Aufenthaltserlaubnis": [
   "Mittwoch, 23.12.2026",
