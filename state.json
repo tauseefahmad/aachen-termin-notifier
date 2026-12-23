@@ -99,5 +99,6 @@
   "Freitag, 19.03.2027",
   "Montag, 22.03.2027",
   "Dienstag, 23.03.2027"
- ]
+ ],
+ "error:list": "Category list: HTTPSConnectionPool(host='termine.staedteregion-aachen.de', port=443): Read timed out. (read timeout=30)"
 }
